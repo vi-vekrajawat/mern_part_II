@@ -1,0 +1,27 @@
+<script>
+    let first  = [1,2,3,5]
+    let second = [7,6,4,2,4,5 ]
+
+    // if(first.length==second.length){
+    //     document.write("Arrays are same but content may be different")
+    // }
+    // else{
+    //     document.write("Arrays are not same ")
+    // }
+
+
+    // Deifferent elements are -
+    if(first.length==second.length){
+        document.write("Deifferent elements are <br>")
+        for(let i = 0;i<=first.length-1;i++){
+            if(first[i]!=second[i]){
+                document.write(first[i]+"  First array <br>")
+                document.write(second[i]+" Second Array <br>")
+                document.write("<br>")
+            }
+        }
+    }
+    else {
+        document.write("Elements are not same ")
+    }
+</script>

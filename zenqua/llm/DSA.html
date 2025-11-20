@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DSA Instructor (Gemini)</title>
+  <style>
+    body {
+      background: #0e1117;
+      color: #f1f1f1;
+      font-family: 'Poppins', sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+    .chat-box {
+      width: 90%;
+      max-width: 600px;
+      background: #1a1f2b;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 0 10px rgba(0,255,255,0.2);
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    textarea {
+      width: 100%;
+      height: 80px;
+      border-radius: 8px;
+      padding: 10px;
+      background: #121620;
+      color: #fff;
+      border: none;
+      resize: none;
+    }
+    button {
+      background: #00ffff;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 8px;
+      color: #000;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .response {
+      background: #10131b;
+      border-radius: 8px;
+      padding: 12px;
+      min-height: 60px;
+      color: #aefaff;
+      white-space: pre-wrap;
+    }
+  </style>
+</head>
+<body>
+  <h1>💻 DSA Instructor</h1>
+  <div class="chat-box">
+    <textarea id="question" placeholder="Ask your DSA question..."></textarea>
+    <button id="askBtn">Ask Instructor</button>
+    <div class="response" id="response">Response will appear here...</div>
+  </div>
+
+  <script>
+    const askBtn = document.getElementById("askBtn");
+    const responseDiv = document.getElementById("response");
+
+    askBtn.addEventListener("click", async () => {
+      const question = document.getElementById("question").value.trim();
+      if (!question) {
+        responseDiv.textContent = "Please type a question!";
+        return;
+      }
+
+      responseDiv.textContent = "Thinking... 💭";
+
+      try {
+        const res = await fetch(
+          "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyCHFP9mmmr4j2z9H_m-1CoHESw0O0rn9wY",
+          {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              contents: [{ parts: [{ text: question }] }],
+              system_instruction: {
+                role: "system",
+                parts: [
+                  {
+                    text: `You are a Data Structure Algorithm constructor. You reply only to DSA-related questions.
+                    If user asks anything else, reply rudely.`
+                  }
+                ]
+              }
+            }),
+          }
+        );
+
+        const data = await res.json();
+        const reply =
+          data?.candidates?.[0]?.content?.parts?.[0]?.text ||
+          "No response from AI.";
+        responseDiv.textContent = reply;
+      } catch (err) {
+        console.error(err);
+        responseDiv.textContent = "Error: " + err.message;
+      }
+    });
+  </script>
+</body>
+</html>

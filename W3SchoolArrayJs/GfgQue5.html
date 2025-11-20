@@ -1,0 +1,12 @@
+<script>
+    let arr = [34,5,7,9,6,4,2,23,4,5,6,7,87,5,34,5,7,87,56,4]
+    for(let i = 0;i<arr.length;i++){
+        for(let j =i+1;j<arr.length;j++){
+            if(arr[i]==arr[j]){
+                arr.splice(j,1)
+                j--
+            }
+        }
+    }
+    document.write(arr)
+</script>

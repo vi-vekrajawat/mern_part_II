@@ -1,0 +1,43 @@
+<!-- Write a JavaScript function to clone an array.
+
+Test Data:
+console.log(array_Clone([1, 2, 4, 0]));
+console.log(array_Clone([1, 2, [4, 0]]));
+[1, 2, 4, 0]
+[1, 2, [4, 0]] -->
+
+
+ <!-- it is first method to create clone of array it creates shallow copy  -->
+
+<!-- <script>
+    const original = [1,2,3]
+    const clone = [... original]
+    document.write(clone)
+</script> -->
+
+
+<!-- it is second method it crates shallow copy-->
+<!-- <script>
+    const original = [1,2,3,4]
+    const clone = original.slice()
+    document.write(clone)
+</script> -->
+
+
+<!-- it is third method it creates shallow copy-->
+<!-- <script>
+    const original = [1,2,4,5]
+    const clone = Array.from(original)
+    document.write(original)
+</script> -->
+
+
+<!-- it is fourth method it will make deep copy -->
+<!-- <script>
+const original = [[1, 2], [3, 4]];
+const clone = JSON.parse(JSON.stringify(original));
+document.write(clone)
+
+ This method does not support functions, undefined, or circular references.
+</script> -->
+

@@ -1,0 +1,157 @@
+body {
+    margin: 0;
+    font-family: Devanagari, sans-serif;
+    background-color: #fff8e1;
+    text-align: center;
+  }
+  
+  #om {
+   position: fixed;
+    height: 50px;
+    margin: 0;
+    z-index: 1;
+    width: 99vw;
+    background-color:white;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 4px 4px 4px 4px #FF9933;
+  }
+  
+  .center {
+    font-size: 1em;
+    color: #b71c1c;
+  }
+  
+  .shiv-row {
+    font-size: 0.5em;
+    color: #4a148c;
+  }
+  
+  .left-to-right p {
+    margin: 0;
+    padding: 0;
+    display: inline-block;
+    animation: moveRight 10s linear infinite alternate;
+  }
+  
+  .right-to-left p {
+    margin: 0;
+    padding: 0;
+    display: inline-block;
+    animation: moveLeft 10s linear infinite alternate;
+  }
+  
+  @keyframes moveRight {
+    from { transform: translateX(-100%); }
+    to   { transform: translateX(1%); }
+  }
+  
+  @keyframes moveLeft {
+    from { transform: translateX(100%); }
+    to   { transform: translateX(-1%); }
+  }
+  #main{
+    height: 50px;
+    width: 99vw;
+    z-index: -1;
+    border: 1px solid green;
+    position: relative;
+    margin: 0;
+    padding: 0;
+    top: 58px;
+    display: flex;
+    justify-content: space-between;
+
+    
+  }
+  #inptBox{
+    margin-top: 10px;
+    width: 300px;
+    height: 25px;
+    margin-left: 280px;
+  }
+  #logoPic{
+    /* border: 1px solid black; */
+    height: 50px; 
+     width: 120px; 
+    margin-left: 20px;
+
+  }
+  #right-main-div{
+    border: 1px solid red;
+    width: 480px;
+    margin-left: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+  }
+  #carouselExample{
+    margin-top: 60px;
+    background-color: red;
+    display: block;
+
+
+  }
+  .carousel-item img{
+    
+    display: block;
+    box-sizing: border-box;
+
+  }
+ .cardImg{
+  margin-top: 10px;
+  background-color: red;
+  border: 1px solid black;
+  /* display: flex; */
+  justify-content: space-around;
+
+  
+ }
+ .cardImg img{
+  height: 300px;
+  width: 304px;
+ }
+ .cardImg img:hover{
+  
+    background-color: #e0e0e0;
+    transform: scale(1.08);
+    transition: all 0.1s ease;
+  
+  
+ }
+ .Temple-video{
+  margin-top: 10px;
+ }
+ .Temple-video iframe{
+  /* display: flex; */
+  height: auto;
+  width: 415px;
+ }
+
+ .audio{
+  /* border: 1px solid red; */
+  box-shadow: #4a148c;
+  display: grid;
+  grid-template-columns: auto auto auto ;
+ }
+ .audio div{
+  margin-top: 25px;
+  box-shadow: 5px 0px 0px 5px rgb(120, 82, 82);
+  border-radius: 10px;
+  width: 380px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 16px;
+ 
+ }
+ .audio audio:hover {
+  background-color: #e0e0e0;
+  transform: scale(1.08);
+  transition: all 0.1s ease;
+}
+.footer1{
+  margin-top: 10px;
+}

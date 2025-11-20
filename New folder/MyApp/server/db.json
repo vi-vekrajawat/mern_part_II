@@ -1,0 +1,35 @@
+{
+  "users": [
+    {
+      "id": "3cdb6bd5-2332-45a6-8a3f-e3fccafdc399",
+      "email": "vivek@gmail.com",
+      "passwordHash": "$2b$10$boOizVLESOnwt8CA9oRX.OHgvXx1bhGCZw0wKvCYAny7qrcvFK/1e"
+    }
+  ],
+  "attendance": [
+    {
+      "userId": "3cdb6bd5-2332-45a6-8a3f-e3fccafdc399",
+      "type": "in",
+      "at": "2025-11-04T13:01:17.942Z",
+      "coords": {}
+    },
+    {
+      "userId": "3cdb6bd5-2332-45a6-8a3f-e3fccafdc399",
+      "type": "out",
+      "at": "2025-11-04T13:01:22.211Z",
+      "coords": {}
+    },
+    {
+      "userId": "3cdb6bd5-2332-45a6-8a3f-e3fccafdc399",
+      "type": "in",
+      "at": "2025-11-04T13:01:40.815Z",
+      "coords": {}
+    },
+    {
+      "userId": "3cdb6bd5-2332-45a6-8a3f-e3fccafdc399",
+      "type": "out",
+      "at": "2025-11-04T13:12:13.041Z",
+      "coords": {}
+    }
+  ]
+}

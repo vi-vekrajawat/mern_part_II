@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Property Card</title>
+</head>
+
+<body>
+  <div id="property-card-1" style="
+    position: relative; 
+    width: 100%; 
+    height: 150px; 
+    border-radius: 12px; 
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  ">
+
+    <!-- Property Image -->
+    <img
+      src="https://media.istockphoto.com/id/517188688/photo/mountain-landscape.jpg?s=1024x1024&w=0&k=20&c=z8_rWaI8x4zApNEEG9DnWlGXyDIXe-OmsAyQ5fGPVV8="
+      alt="Property" style="width: 100%; height: 100%; object-fit: cover;" />
+
+    <!-- Close Button -->
+    <button onclick="document.getElementById('property-card-1').style.display='none';" style="
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background-color: rgba(0, 0, 0, 0.65);
+      border: none;
+      border-radius: 50%;
+      width: 32px;
+      height: 32px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+      z-index: 10;
+      transition: all 0.2s;
+    " onmouseover="this.style.backgroundColor='rgba(0, 0, 0, 0.85)';"
+      onmouseout="this.style.backgroundColor='rgba(0, 0, 0, 0.65)';">
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white"
+        stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M18 6 6 18" />
+        <path d="M6 6l12 12" />
+      </svg>
+    </button>
+
+    <!-- Bottom Info Overlay -->
+    <div style="
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: linear-gradient(to top, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.7) 70%, transparent 100%);
+      padding: 16px 20px 18px 20px;
+      box-sizing: border-box;
+      color: white;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    ">
+      <!-- Price + Bed/Bath Row -->
+      <div style="
+        display:flex;
+        justify-content:space-between;
+        background-color: red;
+        align-items: center;
+        margin-bottom: 8px;
+        padding: 0 10px;
+      ">
+        <!-- Price -->
+        <div style="
+          font-weight: 700; 
+          background-color: yellow;
+          margin-left: 40px;
+          font-size: clamp(16px, 4vw, 18px); 
+          letter-spacing: -0.5px;
+          line-height: 1;
+        ">
+          $354.45
+        </div>
+
+        <!-- Bed & Bath Icons -->
+        <div style="display: flex; align-items: center; margin-right: 40px; font-size: clamp(14px, 3.5vw, 16px); font-weight: 500;">
+          <!-- Beds -->
+          <div style="display: flex; align-items: center;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 4v16" />
+              <path d="M2 8h18a2 2 0 0 1 2 2v10" />
+              <path d="M2 17h20" />
+              <path d="M6 8v9" />
+            </svg>
+            <span>1</span>
+          </div>
+
+          <!-- Baths -->
+          <div style="display: flex; align-items: center;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M10 4 8 6" />
+              <path d="m17 19v2" />
+              <path d="m2 12h20" />
+              <path d="M9 5 7.621 3.621A2.121 2.121 0 0 0 4 5v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5" />
+              <path d="m7 19v2" />
+            </svg>
+            <span>1</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Address -->
+      <div style="
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-left: 40px;
+        width: 100%;
+        padding: 0 10px;
+        opacity: 0.95;
+        font-size: clamp(12px, 3vw, 14px);
+        font-weight: 400;
+        line-height: 1.3;
+      ">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+          viewBox="0 0 24 24" fill="none" stroke="currentColor"
+          stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z" />
+          <circle cx="12" cy="10" r="3" />
+        </svg>
+
+        <span style="
+          margin-left: 6px;
+          white-space: normal;
+          word-break: break-word;
+          width: calc(100% - 20px);
+          display: block;
+        ">
+          Dallhart kdfkl fksljfl ajdfklajfdlkajflkasjfdlkj
+        </span>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>
